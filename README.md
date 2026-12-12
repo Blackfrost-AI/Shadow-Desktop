@@ -1,4 +1,10 @@
-# M3 Code
+# Shadow Desktop
+
+Shadow Desktop is BlackFrost AI’s desktop companion for Shadow CLI, currently in development.
+It is an independent fork of [M3 Code](https://github.com/MiaAI-Lab/m3code), built on
+[T3 Code](https://github.com/pingdotgg/t3code). The source is available under the [MIT License](./LICENSE).
+
+## Inherited M3 Code documentation
 
 <p align="center">
   <img src="m3-code.png" alt="M3 Code" width="100%">
@@ -215,9 +221,9 @@ See [Local models](./docs/user/local-models.md) for setting up servers and provi
 
 ## Credits and license
 
-Upstream T3 Code is built by [T3 Tools](https://github.com/pingdotgg/t3code) and its contributors. This
-fork builds on their work and keeps their copyright notice. It is an independent fork, not
-affiliated with or endorsed by T3 Tools.
+Shadow Desktop builds on [M3 Code by MiaAI-Lab](https://github.com/MiaAI-Lab/m3code) and
+[T3 Code by T3 Tools and its contributors](https://github.com/pingdotgg/t3code).
+BlackFrost AI maintains this fork independently of both upstream projects.
 
 Released under the [MIT License](./LICENSE), the same as upstream. Third-party notices are in
 [third-party-licenses](./third-party-licenses).
